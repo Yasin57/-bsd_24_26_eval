@@ -1,0 +1,15 @@
+info:
+  name: répondre
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{baseUrl}}/sessions/1/repondre"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
